@@ -2,13 +2,13 @@
   "schema": "jinhe-media-pack-v1",
   "packId": "ceshi_v1",
   "cardId": "jinhe_ceshi",
-  "title": "测试图包",
+  "title": "自定义图包",
   "baseUrl": "https://raw.githubusercontent.com/xty686868-web/ceshi/main",
   "updatedAt": "2026-12-23T20:18:00.000000+00:00",
   "items": [
     {
       "id": "01_我:C01:0001",
-      "character": "01_李慧",
+      "character": "01_我",
       "slot": "C01",
       "title": "C01_西装",
       "kind": "sfw",
