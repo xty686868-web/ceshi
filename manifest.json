@@ -3,8 +3,8 @@
   "description": "自定义图标",
   "icons": [
     {
-      "name": "lihui-xizhuang",
-      "url": "https://cdn.jsdelivr.net/gh/xty686868-web/ceshi@main/lihui-xizhuang.png"
+      "name": "medicpick",
+      "url": "https://cdn.jsdelivr.net/gh/xty686868-web/ceshi@main/medicpick.png"
     }
   ]
 }
