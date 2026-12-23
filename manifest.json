@@ -3,17 +3,17 @@
   "packId": "ceshi_v1",
   "cardId": "jinhe_ceshi",
   "title": "测试图包",
-  "baseUrl": "https://cdn.jsdelivr.net/gh/xty686868-web/ceshi@main",
+  "baseUrl": "https://raw.githubusercontent.com/xty686868-web/ceshi/main",
   "updatedAt": "2026-12-23T20:18:00.000000+00:00",
   "items": [
     {
-      "id": "01_洛伊:C01:0001",
-      "character": "01_洛伊",
+      "id": "01_李慧:C01:0001",
+      "character": "01_李慧",
       "slot": "C01",
       "title": "C01_西装",
       "kind": "sfw",
       "tags": [
-        "洛伊",
+        "李慧",
         "西装"
       ],
       "file": "lihui-xizhuang.png"
