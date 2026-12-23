@@ -1,12 +1,22 @@
 {
-  "media_pack_id": "pack-xty686868-ceshi-0001",
-  "name": "图包ceshi",
-  "description": "图片合集",
-  "version": "1.0.0",
-  "images": [
+  "schema": "jinhe-media-pack-v1",
+  "packId": "ceshi_v1",
+  "cardId": "jinhe_ceshi",
+  "title": "测试图包",
+  "baseUrl": "https://cdn.jsdelivr.net/gh/xty686868-web/ceshi@main",
+  "updatedAt": "2026-12-23T20:18:00.000000+00:00",
+  "items": [
     {
-      "url": "https://cdn.jsdelivr.net/gh/xty686868-web/ceshi@main/lihui-xizhuang.png",
-      "title": "图1"
+      "id": "01_洛伊:C01:0001",
+      "character": "01_洛伊",
+      "slot": "C01",
+      "title": "C01_西装",
+      "kind": "sfw",
+      "tags": [
+        "洛伊",
+        "西装"
+      ],
+      "file": "lihui-xizhuang.png"
     }
   ]
 }
