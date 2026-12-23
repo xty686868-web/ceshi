@@ -7,13 +7,13 @@
   "updatedAt": "2026-12-23T20:18:00.000000+00:00",
   "items": [
     {
-      "id": "01_我:C01:0001",
-      "character": "01_我",
+      "id": "01_主角:C01:0001",
+      "character": "01_主角",
       "slot": "C01",
       "title": "C01_西装",
       "kind": "sfw",
       "tags": [
-        "我",
+        "主角",
         "西装"
       ],
       "file": "lihui-xizhuang.png"
