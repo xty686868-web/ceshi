@@ -2,8 +2,8 @@
   "schema": "jinhe-media-pack-v1",
   "packId": "ceshi_v1",
   "cardId": "jinhe_ceshi",
-  "title": "自定义图包",
-  "baseUrl": "https://raw.githubusercontent.com/xty686868-web/ceshi/main",
+  "title": "测试图包",
+  "baseUrl": "https://cdn.jsdelivr.net/gh/xty686868-web/ceshi@main",
   "updatedAt": "2026-12-23T20:18:00.000000+00:00",
   "items": [
     {
