@@ -1,0 +1,11 @@
+{
+  "name": "我的图标包",
+  "description": "自定义图标",
+  "icons": [
+    {
+      "name": "lihui-xizhuang",
+      "url": "https://i.postimg.cc/76HkwvJL/lihui-xizhuang.jpg"
+    }
+  ]
+}
+
